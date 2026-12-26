@@ -1,6 +1,9 @@
 # Snake Game
 
-A snake game for desktop, made with Java and JavaFX.
+[![Build](https://github.com/Supernova1029/snake-game/actions/workflows/build.yml/badge.svg)](https://github.com/Supernova1029/snake-game/actions/workflows/build.yml)
+[![MIT license](https://img.shields.io/github/license/Supernova1029/snake-game)](LICENSE)
+
+A snake game for desktop, made with Java and JavaFX. Eat apples and stars, avoid the rocks and your own tail, and beat your high score.
 
 ![Snake Game](screenshot.png)
 
@@ -28,9 +31,11 @@ In the menu, use the arrow keys or W/S to choose, and Enter or Space to select.
 
 ## Run it
 
-You need a JDK (17 or newer) and [Maven](https://maven.apache.org). Maven downloads JavaFX for you.
+You need a JDK, version 17 or newer ([Adoptium](https://adoptium.net) has a free one), and [Maven](https://maven.apache.org/install.html). Check that both work with `java -version` and `mvn -version`. Maven downloads JavaFX for you, so the first start takes a little longer.
 
 ```
+git clone https://github.com/Supernova1029/snake-game.git
+cd snake-game
 mvn javafx:run
 ```
 
